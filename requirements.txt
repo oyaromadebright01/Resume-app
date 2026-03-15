@@ -1,0 +1,2 @@
+Flask==3.0.0
+# Flask-WTF and WTForms are no longer required for this simple form path
